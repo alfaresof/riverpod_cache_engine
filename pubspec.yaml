@@ -1,7 +1,7 @@
 name: riverpod_cache_engine
 description: A powerful, zero-boilerplate caching library for Riverpod with background garbage collection, auto-refresh mechanisms, and in-memory/persistent storage support.
-version: 1.0.0
-repository: https://github.com/mohmadfarhat/riverpod_cache_engine
+version: 1.0.2
+repository: https://github.com/alfaresof/riverpod_cache_engine
 
 environment:
   sdk: ^3.11.1
